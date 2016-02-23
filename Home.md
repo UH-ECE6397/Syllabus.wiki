@@ -1,3 +1,3 @@
 ## Table of contents
 
-#### [Tools](Tools)
+#### * [Tools](Tools)

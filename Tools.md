@@ -1,3 +1,3 @@
 # PCB Holder/work vise:
 
-1. Panavise Multipurpose workcenter
+1. [Panavise Multipurpose workcenter](Panavise-Multipurpose-Workcenter)
